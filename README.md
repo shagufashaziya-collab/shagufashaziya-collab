@@ -1,7 +1,7 @@
 # Shagufa Shaziya
 
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=250&text=Shagufa%20Shaziya&desc=Java%20Full%20Stack%20Developer&animation=twinkling&color=0:7dd3fc,100:2563eb"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=250&text=Shagufa%20Shaziya&animation=twinkling&color=0:7dd3fc,100:2563eb"/>
 </p>
 
 <p align="center">
